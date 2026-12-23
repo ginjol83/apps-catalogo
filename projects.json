@@ -22,6 +22,12 @@
     "descripcion": "Registra tu peso diario de una manera sencilla, ¡empieza a cambiar tus habitos!",
     "icono": "https://github.com/ginjol83/apps-catalogo/blob/main/iconos/icon512-registro-peso.png?raw=true",
     "store_android": "https://play.google.com/store/apps/details?id=com.ginjol.seguimientopeso"
+  },
+  {
+    "nombre": "Colección de videojuegos",
+    "descripcion": "Organiza tu colección de videojuegos: catálogo sin conexión, lista de deseos, fotos y estadísticas",
+    "icono": "https://github.com/ginjol83/apps-catalogo/blob/main/iconos/icon512-coleccion-videojuegos.png?raw=true",
+    "store_android": "https://play.google.com/store/apps/details?id=com.ginjol.gamecollection"
   }
  
 ]

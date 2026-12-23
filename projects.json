@@ -123,5 +123,37 @@
         "descripcion": "Organize seus videogames: catálogo offline, lista de desejos, fotos e estatísticas"
       }
     }
+  },
+  {
+    "nombre": "PDF Toolbox",
+    "descripcion": "Une, divide, comprime y ordena PDF en tu propio móvil, sin subirlos a internet",
+    "icono": "https://github.com/ginjol83/apps-catalogo/blob/main/iconos/icon512-pdf-toolbox.png?raw=true",
+    "store_android": "https://play.google.com/store/apps/details?id=com.ginjol.pdftoolbox",
+    "textos": {
+      "es": {
+        "nombre": "PDF Toolbox",
+        "descripcion": "Une, divide, comprime y ordena PDF en tu propio móvil, sin subirlos a internet"
+      },
+      "en": {
+        "nombre": "PDF Toolbox",
+        "descripcion": "Merge, split, compress and reorder PDFs on your phone, without uploading them"
+      },
+      "de": {
+        "nombre": "PDF Toolbox",
+        "descripcion": "PDFs auf deinem Handy zusammenfügen, teilen, komprimieren und ordnen, ohne sie hochzuladen"
+      },
+      "fr": {
+        "nombre": "PDF Toolbox",
+        "descripcion": "Fusionnez, divisez, compressez et réorganisez vos PDF sur votre téléphone, sans les envoyer"
+      },
+      "it": {
+        "nombre": "PDF Toolbox",
+        "descripcion": "Unisci, dividi, comprimi e riordina i PDF sul telefono, senza caricarli"
+      },
+      "pt": {
+        "nombre": "PDF Toolbox",
+        "descripcion": "Junte, divida, comprima e reordene PDFs no seu celular, sem enviá-los"
+      }
+    }
   }
 ]

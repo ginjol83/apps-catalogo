@@ -3,31 +3,125 @@
     "nombre": "ISS Tracker Pro",
     "descripcion": "Track the International Space Station in real-time with pass predictions and astronaut information",
     "icono": "https://github.com/ginjol83/apps-catalogo/blob/main/iconos/iss-tracker.png?raw=true",
-    "store_android": "https://play.google.com/store/apps/details?id=io.ginjol.iss.app"
+    "store_android": "https://play.google.com/store/apps/details?id=io.ginjol.iss.app",
+    "textos": {
+      "es": {
+        "nombre": "ISS Tracker Pro",
+        "descripcion": "Sigue la Estación Espacial Internacional en tiempo real, con sus próximos pasos y sus astronautas"
+      },
+      "en": {
+        "nombre": "ISS Tracker Pro",
+        "descripcion": "Track the International Space Station in real time, with pass predictions and astronaut information"
+      },
+      "de": {
+        "nombre": "ISS Tracker Pro",
+        "descripcion": "Verfolge die Internationale Raumstation in Echtzeit, mit Überflügen und Infos zur Besatzung"
+      },
+      "fr": {
+        "nombre": "ISS Tracker Pro",
+        "descripcion": "Suivez la Station spatiale internationale en temps réel, avec ses passages et son équipage"
+      },
+      "it": {
+        "nombre": "ISS Tracker Pro",
+        "descripcion": "Segui la Stazione Spaziale Internazionale in tempo reale, con i passaggi e gli astronauti"
+      },
+      "pt": {
+        "nombre": "ISS Tracker Pro",
+        "descripcion": "Acompanhe a Estação Espacial Internacional em tempo real, com passagens e astronautas"
+      }
+    }
   },
   {
     "nombre": "Smart Energy",
     "descripcion": "Toma el control de tu factura de luz con nuestra app para dispositivos Android. ¡Ahorra energía y dinero de manera inteligente! Nuestra herramienta te ayuda a reducir tu consumo eléctrico de forma sencilla y eficiente. Obtén información en tiempo real sobre el precio de la luz hoy y los precios de mercado eléctrico en España. Además, recibirás consejos personalizados para ahorrar aún más",
     "icono": "https://github.com/ginjol83/apps-catalogo/blob/main/iconos/icon-smartenergy.png?raw=true",
-    "store_android": "https://play.google.com/store/apps/details?id=io.ionic.ahorrallum"
+    "store_android": "https://play.google.com/store/apps/details?id=io.ionic.ahorrallum",
+    "paises": [
+      "ES"
+    ]
   },
   {
     "nombre": "Calculadora interés compuesto",
     "descripcion": "Calculadora de interés compuesto para ayudar a los usuarios a entender y calcular sus inversiones",
     "icono": "https://github.com/ginjol83/apps-catalogo/blob/main/iconos/icon-calculadora-interes-compuesto.png?raw=true",
-    "store_android": "https://play.google.com/store/apps/details?id=com.ginjol.calculadora.interescompuesto"
+    "store_android": "https://play.google.com/store/apps/details?id=com.ginjol.calculadora.interescompuesto",
+    "textos": {
+      "en": {
+        "nombre": "Compound Interest Calculator",
+        "descripcion": "See how your savings could grow, with contributions and a chart"
+      },
+      "de": {
+        "nombre": "Zinseszinsrechner",
+        "descripcion": "Sieh, wie deine Ersparnisse wachsen könnten, mit Einzahlungen und Diagramm"
+      },
+      "fr": {
+        "nombre": "Calcul d’intérêts composés",
+        "descripcion": "Voyez comment votre épargne pourrait grandir, avec versements et graphique"
+      },
+      "it": {
+        "nombre": "Calcolo interesse composto",
+        "descripcion": "Guarda come potrebbero crescere i tuoi risparmi, con versamenti e grafico"
+      },
+      "pt": {
+        "nombre": "Calculadora de juros compostos",
+        "descripcion": "Veja como suas economias podem crescer, com aportes e gráfico"
+      }
+    }
   },
   {
     "nombre": "Registro de peso",
     "descripcion": "Registra tu peso diario de una manera sencilla, ¡empieza a cambiar tus habitos!",
     "icono": "https://github.com/ginjol83/apps-catalogo/blob/main/iconos/icon512-registro-peso.png?raw=true",
-    "store_android": "https://play.google.com/store/apps/details?id=com.ginjol.seguimientopeso"
+    "store_android": "https://play.google.com/store/apps/details?id=com.ginjol.seguimientopeso",
+    "textos": {
+      "en": {
+        "nombre": "Weight log",
+        "descripcion": "Log your daily weight in a simple way and follow your progress"
+      },
+      "de": {
+        "nombre": "Gewichtstagebuch",
+        "descripcion": "Erfasse dein tägliches Gewicht ganz einfach und verfolge deinen Fortschritt"
+      },
+      "fr": {
+        "nombre": "Journal de poids",
+        "descripcion": "Notez votre poids chaque jour en toute simplicité et suivez vos progrès"
+      },
+      "it": {
+        "nombre": "Registro del peso",
+        "descripcion": "Registra il tuo peso ogni giorno in modo semplice e segui i progressi"
+      },
+      "pt": {
+        "nombre": "Registro de peso",
+        "descripcion": "Registre seu peso diário de forma simples e acompanhe seu progresso"
+      }
+    }
   },
   {
     "nombre": "Colección de videojuegos",
     "descripcion": "Organiza tu colección de videojuegos: catálogo sin conexión, lista de deseos, fotos y estadísticas",
     "icono": "https://github.com/ginjol83/apps-catalogo/blob/main/iconos/icon512-coleccion-videojuegos.png?raw=true",
-    "store_android": "https://play.google.com/store/apps/details?id=com.ginjol.gamecollection"
+    "store_android": "https://play.google.com/store/apps/details?id=com.ginjol.gamecollection",
+    "textos": {
+      "en": {
+        "nombre": "Video game collection",
+        "descripcion": "Organize your video games: offline catalog, wishlist, photos and statistics"
+      },
+      "de": {
+        "nombre": "Videospielsammlung",
+        "descripcion": "Organisiere deine Videospiele: Offline-Katalog, Wunschliste, Fotos und Statistiken"
+      },
+      "fr": {
+        "nombre": "Collection de jeux vidéo",
+        "descripcion": "Organisez vos jeux vidéo : catalogue hors connexion, liste de souhaits, photos et statistiques"
+      },
+      "it": {
+        "nombre": "Collezione di videogiochi",
+        "descripcion": "Organizza i tuoi videogiochi: catalogo offline, lista dei desideri, foto e statistiche"
+      },
+      "pt": {
+        "nombre": "Coleção de videogames",
+        "descripcion": "Organize seus videogames: catálogo offline, lista de desejos, fotos e estatísticas"
+      }
+    }
   }
- 
 ]

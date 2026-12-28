@@ -50,12 +50,14 @@ ella sigue ahí hasta que la elimines.</p>
 <ul>
   <li><strong>Datos de la cuenta</strong>: tu correo, un identificador de usuario y, si entras con Google, el nombre y la foto de perfil que Google facilita. Si usas contraseña, se guarda cifrada y no podemos verla.</li>
   <li><strong>Tus juegos</strong>: la colección y la lista de deseos con los datos que hayas apuntado, incluidos precios y notas. Las fotos no se envían.</li>
+  <li><strong>Tus propuestas</strong>: si propones un juego para el catálogo, se envían su título, plataforma, año, región, código impreso y la nota que escribas, con tu identificador de usuario y el de la copia. Ginjol Apps las lee para decidir y puede responderte. Si se aprueba, el juego (nunca tu cuenta ni tu nota) pasa al catálogo que ven todos. Puedes retirar una propuesta mientras esté pendiente.</li>
   <li><strong>Datos técnicos</strong>: la dirección IP y datos de la conexión, para proteger el servicio de abusos.</li>
 </ul>
 <p>El servicio es <strong>Firebase</strong> (Authentication y Cloud Firestore), de Google, que trata estos datos por encargo de
 Ginjol Apps. Los juegos se guardan en centros de datos de la Unión Europea; los datos de la cuenta pueden tratarse en
 Estados Unidos con las garantías que recogen las <a href="https://firebase.google.com/support/privacy">condiciones de privacidad de Firebase</a>.
-Los datos viajan cifrados, cada cuenta solo puede leer los suyos, y no se usan para publicidad ni se venden.
+Los datos viajan cifrados, cada cuenta solo puede leer los suyos (Ginjol Apps lee además las propuestas), y no se usan
+para publicidad ni se venden.
 Se conservan mientras exista la cuenta.</p>
 
 <h2 id="eliminar-cuenta">4. Cómo eliminar tu cuenta</h2>
@@ -63,11 +65,14 @@ Se conservan mientras exista la cuenta.</p>
   <li><strong>Desde la app</strong>: Ajustes &gt; Cuenta &gt; <em>Eliminar la cuenta</em>. Se borran en el momento la cuenta y los juegos guardados en ella.</li>
   <li><strong>Sin la app</strong>: escribe a <a href="mailto:contact@ginjol.com?subject=Eliminar%20cuenta%20de%20Colecci%C3%B3n%20de%20videojuegos">contact@ginjol.com</a> desde el correo de la cuenta y pide que se elimine. Lo haremos en un máximo de 30 días.</li>
 </ul>
+<p>También se borran tus propuestas. Los juegos ya aprobados siguen en el catálogo, sin ningún dato tuyo.</p>
 <p>Los juegos que tengas en tu móvil no se borran. Google puede tardar un tiempo en quitar los datos de sus copias de seguridad.</p>
 
 <h2>5. Catálogo de juegos y otras apps</h2>
 <p>El catálogo viene incluido en la app y se consulta en el dispositivo: tus búsquedas no salen del móvil. Procede de
-Wikidata y de la Wikipedia en inglés, con licencia CC BY-SA 4.0.</p>
+Wikidata y de la Wikipedia en inglés, con licencia CC BY-SA 4.0, y de las listas de software de MAME.</p>
+<p>Una vez al día, la app descarga de Firebase (Google) la lista de juegos añadidos después de publicarse; Google
+recibe la dirección IP y datos técnicos de la conexión, también sin cuenta.</p>
 
 <p>La pantalla <em>Información</em> descarga de GitHub la lista de otras apps de Ginjol. Como cualquier
 servidor web, GitHub recibe la dirección IP y datos técnicos de la conexión. No se envía ningún dato de tu colección.</p>
@@ -153,12 +158,14 @@ delete the account.</p>
 <ul>
   <li><strong>Account data</strong>: your email, a user identifier and, if you sign in with Google, the name and profile picture Google provides. If you use a password, it is stored encrypted and we cannot see it.</li>
   <li><strong>Your games</strong>: the collection and wishlist with the details you wrote down, including prices and notes. Photos are not sent.</li>
+  <li><strong>Your proposals</strong>: if you propose a game for the catalog, its title, platform, year, region, printed code and the note you write are sent, with your user ID and that of the copy. Ginjol Apps reads them to decide and may reply to you. If it is approved, the game (never your account or your note) becomes part of the catalog everyone sees. You can withdraw a proposal while it is pending.</li>
   <li><strong>Technical data</strong>: the IP address and connection data, to protect the service from abuse.</li>
 </ul>
 <p>The service is <strong>Firebase</strong> (Authentication and Cloud Firestore), by Google, which processes this data on behalf
 of Ginjol Apps. The games are kept in data centres in the European Union; account data may be processed in the United
 States under the safeguards in the <a href="https://firebase.google.com/support/privacy">Firebase privacy terms</a>.
-Data is encrypted in transit, each account can read only its own, and it is not used for advertising or sold.
+Data is encrypted in transit, each account can read only its own (Ginjol Apps also reads the proposals), and it is not used
+for advertising or sold.
 It is kept for as long as the account exists.</p>
 
 <h2 id="delete-account">4. How to delete your account</h2>
@@ -166,11 +173,14 @@ It is kept for as long as the account exists.</p>
   <li><strong>In the app</strong>: Settings &gt; Account &gt; <em>Delete account</em>. The account and the games saved in it are deleted at once.</li>
   <li><strong>Without the app</strong>: write to <a href="mailto:contact@ginjol.com?subject=Delete%20Game%20Collection%20account">contact@ginjol.com</a> from the email of the account and ask for its deletion. We will do it within 30 days.</li>
 </ul>
+<p>Your proposals are deleted too. Games already approved stay in the catalog, with none of your data.</p>
 <p>The games on your phone are not deleted. Google may take some time to remove the data from its backups.</p>
 
 <h2>5. Game catalog and other apps</h2>
 <p>The catalog comes with the app and is searched on the device: your searches never leave your phone. It comes from
-Wikidata and the English Wikipedia, under the CC BY-SA 4.0 licence.</p>
+Wikidata and the English Wikipedia, under the CC BY-SA 4.0 licence, and from the MAME software lists.</p>
+<p>Once a day, the app downloads from Firebase (Google) the list of games added since its release; Google receives
+the IP address and technical data of the connection, also without an account.</p>
 
 <p>The <em>About</em> screen downloads the list of other Ginjol apps from GitHub. Like any web server, GitHub
 receives the IP address and technical connection data. No data from your collection is sent.</p>
